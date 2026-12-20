@@ -8,7 +8,9 @@
 
 <div align="center"><a href="https://vanhuy.tech"><img src="profile/dist/cards/experience.svg" width="49%" alt="Experience"></a> <a href="https://vanhuy.tech"><img src="profile/dist/cards/education.svg" width="49%" alt="Education"></a></div>
 
-<div align="center"><a href="https://github.com/hnmnhnmn?tab=repositories"><img src="profile/dist/cards/languages.svg" width="100%" alt="Top language: HTML"></a></div>
+<div align="center"><a href="https://vanhuy.tech"><img src="profile/dist/cards/skills.svg" width="100%" alt="Tech stack: Java, Kotlin, Swift, TypeScript, JavaScript, Python, PHP, Spring Boot, Spring Cloud, Microservices, Node.js, REST APIs, React, Next.js, HTML5, CSS3, Android, Jetpack Compose, SwiftUI, Coroutines, Hilt, Room, MySQL, MongoDB, SQLite, Realm, Docker, Jenkins, CI/CD, Nginx, Linux VPS, Git, JUnit, TDD, SonarQube, Integration testing"></a></div>
+
+<div align="center"><a href="https://github.com/hnmnhnmn?tab=repositories"><img src="profile/dist/cards/languages.svg" width="100%" alt="Top language: PHP"></a></div>
 
 <div align="center"><a href="https://github.com/hnmnhnmn?tab=repositories"><img src="profile/dist/cards/h-projects.svg" width="100%" alt="Featured projects"></a></div>
 
