@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="428" viewBox="0 0 490 428" font-family="'Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif"><clipPath id="kx"><rect width="490" height="428" rx="28"/></clipPath><g clip-path="url(#kx)"><rect width="490" height="428" fill="#f5f3ee"/>
+  <text x="36" y="56" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#5b2bff" text-anchor="start">EXPERIENCE</text>
+  <path transform="translate(450,50)" fill="#5b2bff" d="M0 -16 C1.92 -1.92 1.92 -1.92 16 0 C1.92 1.92 1.92 1.92 0 16 C-1.92 1.92 -1.92 1.92 -16 0 C-1.92 -1.92 -1.92 -1.92 0 -16Z"/>
+  
+    <circle cx="44" cy="108" r="8" fill="#5b2bff"/><line x1="44" y1="120" x2="44" y2="192" stroke="#0e0e10" stroke-opacity=".2" stroke-width="2"/>
+    <text x="68" y="114" fill="#0e0e10" font-size="22" font-weight="900" letter-spacing="-0.5">FPT Software</text>
+    <text x="454" y="112" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#0e0e10" text-anchor="end">10/2024 – NOW</text>
+    <text x="68" y="138" fill="#0e0e10" font-size="15" font-weight="600">Software Engineer · Da Nang</text>
+    <text x="68" y="160" fill="#55555c" font-size="13">Java · Spring Boot · Microservices</text>
+    <circle cx="44" cy="204" r="8" fill="#0e0e10"/><line x1="44" y1="216" x2="44" y2="288" stroke="#0e0e10" stroke-opacity=".2" stroke-width="2"/>
+    <text x="68" y="210" fill="#0e0e10" font-size="22" font-weight="900" letter-spacing="-0.5">Nanobyte</text>
+    <text x="454" y="208" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#0e0e10" text-anchor="end">3/2024 – 10/2024</text>
+    <text x="68" y="234" fill="#0e0e10" font-size="15" font-weight="600">Mobile Engineer · Da Nang</text>
+    <text x="68" y="256" fill="#55555c" font-size="13">Android · Kotlin</text>
+    <circle cx="44" cy="300" r="8" fill="#0e0e10"/>
+    <text x="68" y="306" fill="#0e0e10" font-size="22" font-weight="900" letter-spacing="-0.5">Lutech</text>
+    <text x="454" y="304" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#0e0e10" text-anchor="end">2021 – 2024</text>
+    <text x="68" y="330" fill="#0e0e10" font-size="15" font-weight="600">Android &amp; Back-end Engineer · Da Nang</text>
+    <text x="68" y="352" fill="#55555c" font-size="13">Android · Node.js</text></g></svg>

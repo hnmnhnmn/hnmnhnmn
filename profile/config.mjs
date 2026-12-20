@@ -9,6 +9,16 @@ export default {
   chips: ["Fullstack Web", "Android · Kotlin", "Self-hosted VPS"],
   location: "Viet Nam",
   website: "https://vanhuy.tech",
+  // WakaTime: set `wakatime` to your username (profile must be public),
+  // or add a WAKATIME_API_KEY secret. The card is skipped if neither works.
+  wakatime: "",
+  experience: [
+    { role: "Software Engineer", company: "FPT Software", when: "10/2024 – now", where: "Da Nang", stack: "Java · Spring Boot · Microservices" },
+    { role: "Mobile Engineer", company: "Nanobyte", when: "3/2024 – 10/2024", where: "Da Nang", stack: "Android · Kotlin" },
+    { role: "Android & Back-end Engineer", company: "Lutech", when: "2021 – 2024", where: "Da Nang", stack: "Android · Node.js" },
+  ],
+  education: { degree: "Engineer of Information Technology", school: "Da Nang Univ. of Technology and Science", when: "Graduated 03/2022", extra: ["TOEIC 800 · English B2", "Japanese N4"] },
+  linkedin: "",
   projects: [
     { repo: "CVE-Lens", name: "CVE-Lens", url: "https://hnmnhnmn.github.io/CVE-Lens/", desc: "Zero-install CVE scanner for npm & PyPI. One HTML file, code never leaves your machine." },
     { repo: "Currency-Converter", name: "Currency Converter", desc: "Android currency converter app written in Kotlin." },
