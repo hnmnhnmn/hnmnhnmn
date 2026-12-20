@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" font-family="'Segoe UI',-apple-system,Inter,Helvetica,Arial,sans-serif"><defs><linearGradient id="gh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect x="1" y="1" width="998" height="258" rx="16" fill="#0b0f19" stroke="#1e293b" stroke-width="1.5"/>
+    <clipPath id="hc"><rect x="1" y="1" width="998" height="258" rx="16"/></clipPath>
+    <g clip-path="url(#hc)">
+      <circle cx="880" cy="40" r="170" fill="#8b5cf6" opacity="0.35"><animate attributeName="cy" values="40;70;40" dur="8s" repeatCount="indefinite"/></circle>
+      <circle cx="980" cy="230" r="140" fill="#06b6d4" opacity="0.35"><animate attributeName="cx" values="980;940;980" dur="9s" repeatCount="indefinite"/></circle>
+    </g>
+    <rect x="56" y="58" width="6" height="140" rx="3" fill="url(#gh)"/>
+    <text x="86" y="86" fill="#94a3b8" font-size="16" font-weight="500">Xin chào 👋, I'm</text>
+    <text x="84" y="146" fill="#f1f5f9" font-size="54" font-weight="800" letter-spacing="-1">Nguyen Van Huy</text>
+    <text x="86" y="188" fill="url(#gh)" font-size="22" font-weight="700">Fullstack &amp; Android Developer</text>
+    <text x="86" y="222" fill="#94a3b8" font-size="14">📍 Viet Nam   ·   🌐 vanhuy.tech   ·   “A young boy learns to code”</text></svg>
