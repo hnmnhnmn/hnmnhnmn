@@ -1,6 +1,6 @@
 // Builds SVG cards in profile/dist/cards and README.md from live GitHub data.
 // Run: GITHUB_TOKEN=... node profile/src/readme.mjs  (or with `gh` logged in)
-import { writeFileSync, mkdirSync, rmSync } from "node:fs";
+import { writeFileSync, mkdirSync, rmSync, readFileSync, existsSync } from "node:fs";
 import { execSync } from "node:child_process";
 import cfg from "../config.mjs";
 
@@ -13,7 +13,7 @@ const gql = (query, variables) =>
 
 const { user: u } = await gql(`query($l:String!){user(login:$l){createdAt
   contributionsCollection{restrictedContributionsCount contributionCalendar{totalContributions weeks{contributionDays{contributionCount date}}}}
-  repositories(first:100,ownerAffiliations:OWNER,isFork:false){totalCount nodes{languages(first:10){edges{size node{name color}}}}}}}`, { l: cfg.login });
+  repositories(first:30,ownerAffiliations:OWNER,isFork:false,orderBy:{field:PUSHED_AT,direction:DESC}){totalCount nodes{isPrivate languages(first:10){totalSize edges{size node{name color}}}}}}}`, { l: cfg.login });
 
 // All-time contributions: one query per year since the account was created.
 const since = new Date(u.createdAt).getFullYear(), now = new Date();
@@ -44,10 +44,19 @@ const months = Array.from({ length: 12 }, (_, i) => {
   const key = m.toISOString().slice(0, 7);
   return { l: "JFMAMJJASOND"[m.getMonth()], n: days.filter((d) => d.date.startsWith(key)).reduce((a, d) => a + d.contributionCount, 0) };
 });
-const L = {};
-for (const r of u.repositories.nodes) for (const e of r.languages.edges)
-  (L[e.node.name] ??= { size: 0, color: e.node.color || "#888" }).size += e.size;
-const langs = Object.entries(L).sort((a, b) => b[1].size - a[1].size).slice(0, 6);
+// Languages: the 30 most recently pushed repos, each repo weighted equally
+// (so one big vendored repo can't dominate). If the token can't see private
+// repos (e.g. the Action's default token), reuse the last saved result.
+const LANG_FILE = "profile/data/languages.json";
+let langs;
+if (u.repositories.nodes.some((r) => r.isPrivate) || !existsSync(LANG_FILE)) {
+  const L = {};
+  for (const r of u.repositories.nodes) for (const e of r.languages.edges)
+    (L[e.node.name] ??= { size: 0, color: e.node.color || "#888" }).size += e.size / (r.languages.totalSize || 1);
+  langs = Object.entries(L).sort((a, b) => b[1].size - a[1].size).slice(0, 6);
+  mkdirSync("profile/data", { recursive: true });
+  writeFileSync(LANG_FILE, JSON.stringify(langs, null, 1));
+} else langs = JSON.parse(readFileSync(LANG_FILE, "utf8"));
 const langSum = langs.reduce((a, [, v]) => a + v.size, 0);
 
 // Style
@@ -91,7 +100,7 @@ cards.hero = card("h", 1000, 480, C.ink, `
 let lx = 40;
 const bar = langs.map(([, v]) => { const w = (v.size / langSum) * 920; const r = `<rect x="${lx}" y="150" width="${w}" height="40" fill="${v.color}"/>`; lx += w; return r; }).join("");
 cards.languages = card("l", 1000, 300, C.ink, `
-  ${mono(40, 56, "Languages · by bytes written", C.lime)}
+  ${mono(40, 56, "Languages · recent repos", C.lime)}
   <text x="36" y="124" fill="${C.paper}" font-size="56" font-weight="900" letter-spacing="-2">${esc(langs[0]?.[0] || "")}<tspan fill="${C.mute}" font-size="28" font-weight="700" dx="14">${((langs[0]?.[1].size / langSum) * 100).toFixed(0)}% of my code</tspan></text>
   <clipPath id="lb"><rect x="40" y="150" width="920" height="40" rx="20"/></clipPath><g clip-path="url(#lb)">${bar}</g>
   ${langs.map(([n, v], i) => `<g transform="translate(${40 + i * 155},244)"><circle cx="7" cy="-6" r="7" fill="${v.color}"/><text x="22" fill="${C.paper}" font-size="16" font-weight="700">${esc(n)}</text>${mono(22, 22, `${((v.size / langSum) * 100).toFixed(1)}%`, C.mute, 12)}</g>`).join("")}`);
