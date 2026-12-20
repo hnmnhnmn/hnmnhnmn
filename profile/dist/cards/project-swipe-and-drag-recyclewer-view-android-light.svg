@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="330" height="170" viewBox="0 0 330 170" font-family="'Segoe UI',-apple-system,Inter,Helvetica,Arial,sans-serif"><defs><linearGradient id="gc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect x="1" y="1" width="328" height="168" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
-      <rect x="1" y="1" width="328" height="5" rx="2.5" fill="url(#gc)"/>
-      <path transform="translate(22,26) scale(1.1)" fill="#64748b" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.71 1.71.75.75 0 0 1-1.07 1.05A2.5 2.5 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.71A2.5 2.5 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.09a.25.25 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>
-      <text x="48" y="40" fill="#0f172a" font-size="17" font-weight="700">Swipe &amp; Drag List</text>
-      <text x="306" y="40" fill="#64748b" font-size="16" text-anchor="end">↗</text>
-      <text x="22" y="74" fill="#64748b" font-size="13">Android RecyclerView with swipe and</text><text x="22" y="94" fill="#64748b" font-size="13">drag-to-reorder.</text>
-      <circle cx="28" cy="144" r="5" fill="#b07219"/><text x="40" y="148" fill="#64748b" font-size="12">Java</text>
-      <text x="306" y="148" fill="#64748b" font-size="12" text-anchor="end">★ 0   ⑂ 0</text></svg>

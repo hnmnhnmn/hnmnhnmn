@@ -5,6 +5,8 @@ export default {
   name: "Nguyen Van Huy",
   title: "Fullstack & Android Developer",
   tagline: "A young boy learns to code",
+  subtitle: "Web apps with TypeScript & PHP, Android apps with Kotlin.",
+  chips: ["Fullstack Web", "Android · Kotlin", "Self-hosted VPS"],
   location: "Viet Nam",
   website: "https://vanhuy.tech",
   projects: [
