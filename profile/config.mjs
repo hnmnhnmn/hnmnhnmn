@@ -19,6 +19,15 @@ export default {
   ],
   education: { degree: "Engineer of Information Technology", school: "Da Nang Univ. of Technology and Science", when: "Graduated 03/2022", extra: ["TOEIC 800 · English B2", "Japanese N4"] },
   linkedin: "",
+  skills: [
+    { group: "Languages", items: ["Java", "Kotlin", "Swift", "TypeScript", "JavaScript", "Python", "PHP"] },
+    { group: "Backend", items: ["Spring Boot", "Spring Cloud", "Microservices", "Node.js", "REST APIs"] },
+    { group: "Frontend", items: ["React", "Next.js", "HTML5", "CSS3"] },
+    { group: "Mobile", items: ["Android", "Jetpack Compose", "SwiftUI", "Coroutines", "Hilt", "Room"] },
+    { group: "Data", items: ["MySQL", "MongoDB", "SQLite", "Realm"] },
+    { group: "DevOps", items: ["Docker", "Jenkins", "CI/CD", "Nginx", "Linux VPS", "Git"] },
+    { group: "Quality", items: ["JUnit", "TDD", "SonarQube", "Integration testing"] },
+  ],
   projects: [
     { repo: "CVE-Lens", name: "CVE-Lens", url: "https://hnmnhnmn.github.io/CVE-Lens/", desc: "Zero-install CVE scanner for npm & PyPI. One HTML file, code never leaves your machine." },
     { repo: "Currency-Converter", name: "Currency Converter", desc: "Android currency converter app written in Kotlin." },
