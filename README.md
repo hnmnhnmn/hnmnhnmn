@@ -4,9 +4,9 @@
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=hnmnhnmn&label=PROFILE%20VIEWS&color=d4f55a&labelColor=0e0e10&style=flat-square" alt="Profile views"></p>
 
-<div align="center"><a href="https://github.com/hnmnhnmn"><img src="profile/dist/cards/stats.svg" width="49%" alt="248 contributions all time"></a> <a href="https://github.com/hnmnhnmn"><img src="profile/dist/cards/streak.svg" width="49%" alt="2-day longest streak"></a></div>
+<div align="center"><a href="https://github.com/hnmnhnmn"><img src="profile/dist/cards/stats.svg" width="49%" alt="249 contributions all time"></a> <a href="https://github.com/hnmnhnmn"><img src="profile/dist/cards/streak.svg" width="49%" alt="2-day longest streak"></a></div>
 
-<div align="center"><a href="https://github.com/hnmnhnmn?tab=repositories"><img src="profile/dist/cards/languages.svg" width="100%" alt="Top language: PHP"></a></div>
+<div align="center"><a href="https://github.com/hnmnhnmn?tab=repositories"><img src="profile/dist/cards/languages.svg" width="100%" alt="Top language: HTML"></a></div>
 
 <div align="center"><a href="https://github.com/hnmnhnmn?tab=repositories"><img src="profile/dist/cards/h-projects.svg" width="100%" alt="Featured projects"></a></div>
 
