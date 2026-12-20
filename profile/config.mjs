@@ -8,7 +8,7 @@ export default {
   subtitle: "Web apps with TypeScript & PHP, Android apps with Kotlin.",
   chips: ["Fullstack Web", "Android · Kotlin", "Self-hosted VPS"],
   location: "Viet Nam",
-  website: "https://vanhuy.tech",
+  website: "https://huyn8n.site",
   experience: [
     { role: "Software Engineer", company: "FPT Software", when: "10/2024 – now", where: "Da Nang", stack: "Java · Spring Boot · Microservices" },
     { role: "Mobile Engineer", company: "Nanobyte", when: "3/2024 – 10/2024", where: "Da Nang", stack: "Android · Kotlin" },
